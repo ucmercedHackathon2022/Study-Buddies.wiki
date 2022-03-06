@@ -1,7 +1,6 @@
 ![buddystudy-2](https://user-images.githubusercontent.com/59108277/156912064-77280759-4908-4145-98f0-8e647f6f3fc5.svg)
 ## Welcome to the Buddy Study wiki! 
 You're in the right place if you want to learn more about our website.
-Our Inspiration: As exam season comes up, people want to be able to study with other students in their desired class. Buddy Study is a website that will match you with another student who is looking to study for a certain subject or class. You will be presented with a list of potential matches, that has a prediction percentage of how well you will work with this student. 
 
 ### Inspiration: 
 Especially since exam season is coming up, we wanted to create a website that would make it more beneficial for students to study and make the most out of their limited time. One way we thought of doing this was to create a platform that would match students with each other to become study buddies for each other. Having a study buddy for a class is always helpful because you can keep each other accountable for doing work and keeping track, instead of relying on your own personal deadlines. 
